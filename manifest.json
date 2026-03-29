@@ -1,0 +1,17 @@
+{
+  "name": "AAI ATC Mission Control",
+  "short_name": "ATC 2026",
+  "description": "Personal study tracker for AAI ATC 2026 exam prep",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0a0c10",
+  "theme_color": "#f5a623",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23f5a623'/><text y='68' font-size='52' font-family='monospace' font-weight='bold' fill='%23000' x='10'>ATC</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
